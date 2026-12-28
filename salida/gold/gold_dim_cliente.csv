@@ -1,0 +1,210 @@
+KUNNR,VKORG,WAERS,ZTERM,BAJA_AREA,SIN_KNVV,NAME1,LAND1,ORT01,BAJA_CLIENTE,SIN_KNA1
+0000050030,2000,USD,0060,False,False,Comercializadora del Norte,MX,Puebla,False,False
+0000050006,3000,BRL,0001,False,False,Mayoreo Premium,MX,Monterrey,False,False
+0000050073,3000,BRL,0060,False,False,Grupo SA de CV,MX,Monterrey,False,False
+0000050052,1000,MXN,0060,False,False,Bebidas  Premium,MX,Guadalajara,False,False
+0000050016,3000,BRL,0030,False,False,Mayoreo Internacional,DE,Munich,False,False
+0000050010,2000,USD,0030,False,False,Super  del  Norte,BR,Rio de Janeiro,False,False
+0000050026,3000,BRL,0030,False,False,Comercializadora SA de CV,US,Houston,False,False
+0000050003,1000,MXN,0030,False,False,Bebidas del Valle,MX,Monterrey,False,False
+0000050037,1000,MXN,0030,False,False,Distribuidora Internacional,MX,Merida,False,False
+0000050072,1000,MXN,0060,False,False,Abarrotes y Asociados,BR,Brasilia,False,False
+0000050019,2000,USD,0060,False,False,Super Express,US,Los Angeles,False,False
+0000050023,2000,USD,NT30,False,False,Bebidas Global,MX,Ciudad de Mexico,False,False
+0000050011,2000,USD,NT30,False,False,Abarrotes Express,US,Chicago,False,False
+0000050032,1000,MXN,0001,False,False,Mayoreo Premium,US,Miami,False,False
+0000050005,3000,BRL,0060,False,False,Central Internacional,MX,Ciudad de Mexico,False,False
+0000050055,1000,MXN,NT30,False,False,Bebidas Internacional,MX,Guadalajara,False,False
+0000050029,2000,USD,0030,False,False,Bebidas Internacional,MX,Guadalajara,False,False
+0000050048,2000,USD,0030,False,False,Super del Valle,MX,Puebla,False,False
+0000050002,3000,BRL,0001,False,False,Distribuidora Internacional,US,Chicago,False,False
+0000050007,1000,MXN,0001,False,False,Super Internacional,US,Los Angeles,False,False
+0000050018,3000,BRL,0030,False,False,Comercializadora Premium,MX,Monterrey,True,False
+0000050065,2000,USD,0001,False,False,Mayoreo Express,MX,Ciudad de Mexico,False,False
+0000050009,2000,USD,NT30,False,False,Super Global,MX,Ciudad de Mexico,False,False
+0000050054,2000,USD,0030,False,False,Distribuidora del Norte,BR,Rio de Janeiro,False,False
+0000050038,2000,USD,0030,False,False,Abarrotes Express,MX,Ciudad de Mexico,False,False
+0000050068,2000,USD,0001,False,False,Mayoreo y Asociados,MX,Puebla,False,False
+0000050031,2000,USD,0001,False,False,Importadora del Norte,DE,Berlin,True,False
+0000050046,1000,MXN,NT30,False,False,Bebidas Express,US,Miami,False,False
+0000050013,2000,USD,0030,False,False,Tienda Internacional,MX,Ciudad de Mexico,False,False
+0000050017,3000,BRL,0001,False,False,Tienda Global,US,Miami,False,False
+0000050059,3000,BRL,0001,False,False,Abarrotes Global,MX,Ciudad de Mexico,False,False
+0000050023,1000,MXN,0030,False,False,Bebidas Global,MX,Ciudad de Mexico,False,False
+0000050045,3000,BRL,0030,False,False,Abarrotes del Norte,MX,Guadalajara,False,False
+0000050003,2000,USD,NT30,False,False,Bebidas del Valle,MX,Monterrey,False,False
+0000050005,2000,USD,0030,False,False,Central Internacional,MX,Ciudad de Mexico,False,False
+0000050077,2000,USD,0030,False,False,Abarrotes  Internacional,BR,Rio de Janeiro,False,False
+0000050060,1000,MXN,0001,False,False,Importadora del Norte,MX,Ciudad de Mexico,False,False
+0000050071,2000,USD,0060,False,False,Tienda del Valle,MX,Ciudad de Mexico,False,False
+0000050017,2000,USD,0001,False,False,Tienda Global,US,Miami,False,False
+0000050028,2000,USD,0030,False,False,Bebidas Internacional,MX,Ciudad de Mexico,False,False
+0000050025,2000,USD,0030,False,False,Bebidas Express,BR,Sao Paulo,False,False
+0000050076,3000,BRL,0001,False,False,Tienda Internacional,BR,Rio de Janeiro,False,False
+0000050027,2000,USD,NT30,False,False,Bebidas Internacional,MX,Ciudad de Mexico,False,False
+0000050014,2000,USD,0060,False,False,Importadora Internacional,MX,Monterrey,False,False
+0000050035,3000,BRL,NT30,False,False,Mayoreo Express,MX,Monterrey,False,False
+0000050026,1000,MXN,0001,False,False,Comercializadora SA de CV,US,Houston,False,False
+0000050062,3000,BRL,0001,False,False,Comercializadora  Global,MX,Merida,False,False
+0000050062,2000,USD,0030,False,False,Comercializadora  Global,MX,Merida,False,False
+0000050067,2000,USD,NT30,False,False,Mayoreo SA de CV,MX,Merida,False,False
+0000050004,1000,MXN,0060,False,False,Distribuidora Internacional,MX,Guadalajara,False,False
+0000050033,1000,MXN,NT30,False,False,Bebidas y Asociados,DE,Berlin,False,False
+0000050021,2000,USD,0030,False,False,Abarrotes Internacional,MX,Guadalajara,False,False
+0000050024,1000,MXN,0030,False,False,Grupo Internacional,MX,Monterrey,False,False
+0000050001,1000,MXN,0001,False,False,Distribuidora Premium,MX,Guadalajara,False,False
+0000050069,3000,BRL,0001,False,False,Importadora Premium,BR,Rio de Janeiro,False,False
+0000050006,1000,MXN,0001,False,False,Mayoreo Premium,MX,Monterrey,False,False
+0000050068,3000,BRL,0001,False,False,Mayoreo y Asociados,MX,Puebla,False,False
+0000050013,1000,MXN,0001,False,False,Tienda Internacional,MX,Ciudad de Mexico,False,False
+0000050061,2000,USD,0030,False,False,Central SA de CV,US,Houston,False,False
+0000050032,2000,USD,0060,False,False,Mayoreo Premium,US,Miami,False,False
+0000050057,3000,BRL,0001,False,False,Mayoreo y Asociados,MX,Ciudad de Mexico,False,False
+0000050034,2000,USD,0030,False,False,Abarrotes del Norte,MX,Ciudad de Mexico,False,False
+0000050007,2000,USD,0030,False,False,Super Internacional,US,Los Angeles,False,False
+0000050036,3000,BRL,NT30,False,False,Comercializadora del Norte,BR,Brasilia,False,False
+0000050063,1000,MXN,0001,False,False,Central y Asociados,DE,Berlin,False,False
+0000050047,2000,USD,0030,False,False,Comercializadora Internacional,BR,Sao Paulo,False,False
+0000050058,3000,BRL,0030,False,False,Tienda  Global,MX,Puebla,False,False
+0000050009,3000,BRL,0030,False,False,Super Global,MX,Ciudad de Mexico,False,False
+0000050042,3000,BRL,NT30,False,False,Mayoreo y Asociados,MX,Merida,False,False
+0000050075,3000,BRL,0030,False,False,Grupo  Global,MX,Ciudad de Mexico,False,False
+0000050050,2000,USD,NT30,False,False,Central Express,MX,Monterrey,False,False
+0000050001,2000,USD,0060,False,False,Distribuidora Premium,MX,Guadalajara,False,False
+0000050054,1000,MXN,0060,False,False,Distribuidora del Norte,BR,Rio de Janeiro,False,False
+0000050056,2000,USD,0001,False,False,Bebidas del Valle,MX,Ciudad de Mexico,False,False
+0000050066,3000,BRL,NT30,False,False,Importadora Internacional,US,Los Angeles,False,False
+0000050043,3000,BRL,NT30,False,False,Grupo Internacional,BR,Sao Paulo,False,False
+0000050074,1000,MXN,0060,False,False,Tienda Global,US,Los Angeles,False,False
+0000050027,1000,MXN,0001,False,False,Bebidas Internacional,MX,Ciudad de Mexico,False,False
+0000050038,1000,MXN,0001,False,False,Abarrotes Express,MX,Ciudad de Mexico,False,False
+0000050079,2000,USD,NT30,False,False,Central Express,MX,Merida,False,False
+0000050002,2000,USD,0001,False,False,Distribuidora Internacional,US,Chicago,False,False
+0000050080,3000,BRL,NT30,False,False,Importadora Express,DE,Berlin,False,False
+0000050044,1000,MXN,0001,False,False,Abarrotes Global,MX,Monterrey,False,False
+0000050047,3000,BRL,0030,False,False,Comercializadora Internacional,BR,Sao Paulo,False,False
+0000050041,3000,BRL,0001,False,False,Distribuidora Premium,MX,Puebla,False,False
+0000050022,1000,MXN,NT30,False,False,Tienda Express,MX,Ciudad de Mexico,False,False
+0000050075,2000,USD,0060,False,False,Grupo  Global,MX,Ciudad de Mexico,False,False
+0000050053,2000,USD,0030,False,False,Grupo y Asociados,US,Miami,False,False
+0000050015,3000,BRL,0001,False,False,Comercializadora Express,BR,Brasilia,False,False
+0000050063,2000,USD,NT30,False,False,Central y Asociados,DE,Berlin,False,False
+0000050040,2000,USD,NT30,False,False,Super del Norte,MX,Merida,False,False
+0000050018,2000,USD,0060,False,False,Comercializadora Premium,MX,Monterrey,True,False
+0000050051,3000,BRL,0060,False,False,Super y Asociados,US,Los Angeles,False,False
+0000050049,3000,BRL,0030,False,False,Importadora Internacional,MX,Ciudad de Mexico,False,False
+0000050078,1000,MXN,0030,False,False,Importadora Express,US,Chicago,False,False
+0000050070,1000,MXN,0030,False,False,Bebidas del Valle,MX,Ciudad de Mexico,False,False
+0000050008,2000,USD,0030,False,False,Super Global,BR,Brasilia,False,False
+0000050011,1000,MXN,0030,False,False,Abarrotes Express,US,Chicago,False,False
+0000050046,2000,USD,0030,False,False,Bebidas Express,US,Miami,False,False
+0000050031,3000,BRL,0001,False,False,Importadora del Norte,DE,Berlin,True,False
+0000050066,2000,USD,0030,False,False,Importadora Internacional,US,Los Angeles,False,False
+0000050039,1000,MXN,0060,False,False,Central Premium,MX,Monterrey,True,False
+0000050020,2000,USD,0060,False,False,Mayoreo SA de CV,MX,Monterrey,False,False
+0000050012,2000,USD,0060,False,False,Abarrotes Express,US,Houston,False,False
+0000050064,3000,BRL,NT30,False,False,Mayoreo Premium,MX,Puebla,True,False
+0000050006,2000,,,,True,Mayoreo Premium,MX,Monterrey,False,False
+0000050059,2000,,,,True,Abarrotes Global,MX,Ciudad de Mexico,False,False
+0000050048,1000,,,,True,Super del Valle,MX,Puebla,False,False
+0000050012,3000,,,,True,Abarrotes Express,US,Houston,False,False
+0000050008,3000,,,,True,Super Global,BR,Brasilia,False,False
+0000050024,2000,,,,True,Grupo Internacional,MX,Monterrey,False,False
+0000050060,2000,,,,True,Importadora del Norte,MX,Ciudad de Mexico,False,False
+0000050028,3000,,,,True,Bebidas Internacional,MX,Ciudad de Mexico,False,False
+0000050071,3000,,,,True,Tienda del Valle,MX,Ciudad de Mexico,False,False
+0000050052,2000,,,,True,Bebidas  Premium,MX,Guadalajara,False,False
+0000050051,2000,,,,True,Super y Asociados,US,Los Angeles,False,False
+0000050023,3000,,,,True,Bebidas Global,MX,Ciudad de Mexico,False,False
+0000050030,1000,,,,True,Comercializadora del Norte,MX,Puebla,False,False
+0000050003,3000,,,,True,Bebidas del Valle,MX,Monterrey,False,False
+0000050072,2000,,,,True,Abarrotes y Asociados,BR,Brasilia,False,False
+0000050057,1000,,,,True,Mayoreo y Asociados,MX,Ciudad de Mexico,False,False
+0000050031,1000,,,,True,Importadora del Norte,DE,Berlin,True,False
+0000050052,3000,,,,True,Bebidas  Premium,MX,Guadalajara,False,False
+0000050045,2000,,,,True,Abarrotes del Norte,MX,Guadalajara,False,False
+0000050065,3000,,,,True,Mayoreo Express,MX,Ciudad de Mexico,False,False
+0000050022,2000,,,,True,Tienda Express,MX,Ciudad de Mexico,False,False
+0000050063,3000,,,,True,Central y Asociados,DE,Berlin,False,False
+0000050020,3000,,,,True,Mayoreo SA de CV,MX,Monterrey,False,False
+0000050058,1000,,,,True,Tienda  Global,MX,Puebla,False,False
+0000050026,2000,,,,True,Comercializadora SA de CV,US,Houston,False,False
+0000050025,1000,,,,True,Bebidas Express,BR,Sao Paulo,False,False
+0000050030,3000,,,,True,Comercializadora del Norte,MX,Puebla,False,False
+0000050027,3000,,,,True,Bebidas Internacional,MX,Ciudad de Mexico,False,False
+0000050075,1000,,,,True,Grupo  Global,MX,Ciudad de Mexico,False,False
+0000050061,1000,,,,True,Central SA de CV,US,Houston,False,False
+0000050049,1000,,,,True,Importadora Internacional,MX,Ciudad de Mexico,False,False
+0000050076,1000,,,,True,Tienda Internacional,BR,Rio de Janeiro,False,False
+0000050070,2000,,,,True,Bebidas del Valle,MX,Ciudad de Mexico,False,False
+0000050011,3000,,,,True,Abarrotes Express,US,Chicago,False,False
+0000050069,1000,,,,True,Importadora Premium,BR,Rio de Janeiro,False,False
+0000050017,1000,,,,True,Tienda Global,US,Miami,False,False
+0000050080,1000,,,,True,Importadora Express,DE,Berlin,False,False
+0000050045,1000,,,,True,Abarrotes del Norte,MX,Guadalajara,False,False
+0000050065,1000,,,,True,Mayoreo Express,MX,Ciudad de Mexico,False,False
+0000050062,1000,,,,True,Comercializadora  Global,MX,Merida,False,False
+0000050010,1000,,,,True,Super  del  Norte,BR,Rio de Janeiro,False,False
+0000050021,3000,,,,True,Abarrotes Internacional,MX,Guadalajara,False,False
+0000050056,1000,,,,True,Bebidas del Valle,MX,Ciudad de Mexico,False,False
+0000050077,3000,,,,True,Abarrotes  Internacional,BR,Rio de Janeiro,False,False
+0000050037,2000,,,,True,Distribuidora Internacional,MX,Merida,False,False
+0000050014,3000,,,,True,Importadora Internacional,MX,Monterrey,False,False
+0000050013,3000,,,,True,Tienda Internacional,MX,Ciudad de Mexico,False,False
+0000050032,3000,,,,True,Mayoreo Premium,US,Miami,False,False
+0000050036,1000,,,,True,Comercializadora del Norte,BR,Brasilia,False,False
+0000050041,2000,,,,True,Distribuidora Premium,MX,Puebla,False,False
+0000050018,1000,,,,True,Comercializadora Premium,MX,Monterrey,True,False
+0000050004,3000,,,,True,Distribuidora Internacional,MX,Guadalajara,False,False
+0000050016,1000,,,,True,Mayoreo Internacional,DE,Munich,False,False
+0000050074,3000,,,,True,Tienda Global,US,Los Angeles,False,False
+0000050001,3000,,,,True,Distribuidora Premium,MX,Guadalajara,False,False
+0000050076,2000,,,,True,Tienda Internacional,BR,Rio de Janeiro,False,False
+0000050048,3000,,,,True,Super del Valle,MX,Puebla,False,False
+0000050028,1000,,,,True,Bebidas Internacional,MX,Ciudad de Mexico,False,False
+0000050067,3000,,,,True,Mayoreo SA de CV,MX,Merida,False,False
+0000050034,1000,,,,True,Abarrotes del Norte,MX,Ciudad de Mexico,False,False
+0000050039,3000,,,,True,Central Premium,MX,Monterrey,True,False
+0000050064,1000,,,,True,Mayoreo Premium,MX,Puebla,True,False
+0000050059,1000,,,,True,Abarrotes Global,MX,Ciudad de Mexico,False,False
+0000050050,3000,,,,True,Central Express,MX,Monterrey,False,False
+0000050047,1000,,,,True,Comercializadora Internacional,BR,Sao Paulo,False,False
+0000050044,2000,,,,True,Abarrotes Global,MX,Monterrey,False,False
+0000050038,3000,,,,True,Abarrotes Express,MX,Ciudad de Mexico,False,False
+0000050068,1000,,,,True,Mayoreo y Asociados,MX,Puebla,False,False
+0000050033,3000,,,,True,Bebidas y Asociados,DE,Berlin,False,False
+0000050054,3000,,,,True,Distribuidora del Norte,BR,Rio de Janeiro,False,False
+0000050020,1000,,,,True,Mayoreo SA de CV,MX,Monterrey,False,False
+0000050064,2000,,,,True,Mayoreo Premium,MX,Puebla,True,False
+0000050024,3000,,,,True,Grupo Internacional,MX,Monterrey,False,False
+0000050074,2000,,,,True,Tienda Global,US,Los Angeles,False,False
+0000050005,1000,,,,True,Central Internacional,MX,Ciudad de Mexico,False,False
+0000050034,3000,,,,True,Abarrotes del Norte,MX,Ciudad de Mexico,False,False
+0000050025,3000,,,,True,Bebidas Express,BR,Sao Paulo,False,False
+0000050009,1000,,,,True,Super Global,MX,Ciudad de Mexico,False,False
+0000050033,2000,,,,True,Bebidas y Asociados,DE,Berlin,False,False
+0000050043,2000,,,,True,Grupo Internacional,BR,Sao Paulo,False,False
+0000050042,1000,,,,True,Mayoreo y Asociados,MX,Merida,False,False
+0000050004,2000,,,,True,Distribuidora Internacional,MX,Guadalajara,False,False
+0000050070,3000,,,,True,Bebidas del Valle,MX,Ciudad de Mexico,False,False
+0000050057,2000,,,,True,Mayoreo y Asociados,MX,Ciudad de Mexico,False,False
+0000050055,3000,,,,True,Bebidas Internacional,MX,Guadalajara,False,False
+0000050061,3000,,,,True,Central SA de CV,US,Houston,False,False
+0000050073,2000,,,,True,Grupo SA de CV,MX,Monterrey,False,False
+0000050021,1000,,,,True,Abarrotes Internacional,MX,Guadalajara,False,False
+0000050043,1000,,,,True,Grupo Internacional,BR,Sao Paulo,False,False
+0000050010,3000,,,,True,Super  del  Norte,BR,Rio de Janeiro,False,False
+0000050039,2000,,,,True,Central Premium,MX,Monterrey,True,False
+0000050056,3000,,,,True,Bebidas del Valle,MX,Ciudad de Mexico,False,False
+0000050014,1000,,,,True,Importadora Internacional,MX,Monterrey,False,False
+0000050072,3000,,,,True,Abarrotes y Asociados,BR,Brasilia,False,False
+0000050049,2000,,,,True,Importadora Internacional,MX,Ciudad de Mexico,False,False
+0000050051,1000,,,,True,Super y Asociados,US,Los Angeles,False,False
+0000050041,1000,,,,True,Distribuidora Premium,MX,Puebla,False,False
+0000050053,1000,,,,True,Grupo y Asociados,US,Miami,False,False
+0000050079,3000,,,,True,Central Express,MX,Merida,False,False
+0000050078,3000,,,,True,Importadora Express,US,Chicago,False,False
+0000050008,1000,,,,True,Super Global,BR,Brasilia,False,False
+0000050040,3000,,,,True,Super del Norte,MX,Merida,False,False
+0000050036,2000,,,,True,Comercializadora del Norte,BR,Brasilia,False,False
+0000050019,3000,,,,True,Super Express,US,Los Angeles,False,False
