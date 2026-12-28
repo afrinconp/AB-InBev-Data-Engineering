@@ -614,7 +614,6 @@ Para comprobar las claves al volver a abrir un CSV, comienza con `pd.read_csv(ru
 - El proveedor puede revisar sus series históricas. Si en otro corte cambian los resultados, compara primero las filas de Silver FX por fecha y moneda, después las fechas utilizadas por las posiciones y finalmente el importe en USD. Una diferencia de huella por sí sola no identifica la causa.
 - La prueba se ejecutó en un proceso limpio de IPython. La interfaz de carga de Google Colab y el montaje opcional de Drive requieren una sesión de ese servicio y no se probaron en esa plataforma.
 - El perfil usa los códigos y longitudes de este extracto. Antes de ampliar a otros mandantes revisaría sus catálogos, reglas de clase documental y divisiones comerciales.
-- Las conversiones MARM ausentes impiden expresar todas las cantidades en una unidad común. La métrica monetaria no requiere esa conversión. Mantengo separados NT30 y 0030 mientras no exista un catálogo que confirme su equivalencia.
 - El notebook detiene la construcción de Gold si Silver no concilia. Si en otro corte hay descuadres, el informe posterior de la sección 5 podría no ejecutarse. Como mejora propondría persistir ese diagnóstico antes de detener el flujo. La lógica original se conserva.
 - Los controles con assert requieren Python sin optimización. Para producción convendría formalizar las reglas críticas como excepciones explícitas y registrar el lote. La publicación por corte es una propuesta de Azure. La exportación local escribe en rutas fijas.
 
