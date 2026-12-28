@@ -62,7 +62,6 @@ La propuesta de Azure Data Factory y Databricks está en la sección 7 del noteb
 | `README.md` | Guía técnica, resultados y limitaciones |
 | `Examen_Data_Engineer.ipynb` | Solución ejecutada con la plantilla del candidato, el diagrama original y consultas HTTP directas |
 | `datasets_examen.zip` | Entrada proporcionada por el evaluador |
-| `sap_data/` | Siete CSV extraídos o preparados previamente |
 | `salida/silver/` | Ocho CSV generados |
 | `salida/gold/` | Tres CSV generados |
 
